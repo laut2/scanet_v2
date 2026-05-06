@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /Users/jhpark/Desktop/sentinel_v2_build)",
+      "Bash(cp /Users/jhpark/Desktop/sentinel_v2/probe_loop.py /Users/jhpark/Desktop/sentinel_v2_build/)",
+      "Bash(cp /Users/jhpark/Desktop/sentinel_v2/web_probe_detailed_v2.py /Users/jhpark/Desktop/sentinel_v2_build/)",
+      "Bash(cp /Users/jhpark/Desktop/sentinel_v2/probe_loop.spec /Users/jhpark/Desktop/sentinel_v2_build/)",
+      "Bash(cp /Users/jhpark/Desktop/sentinel_v2/requirements.txt /Users/jhpark/Desktop/sentinel_v2_build/)"
+    ]
+  }
+}

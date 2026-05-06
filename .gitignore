@@ -1,0 +1,12 @@
+# 파이썬 가상환경 및 캐시
+venv/
+__pycache__/
+*.py[cod]
+
+# 빌드 결과물 및 실행 파일 (용량 절약의 핵심)
+build/
+dist/
+*.exe
+
+# 시스템 파일
+.DS_Store
